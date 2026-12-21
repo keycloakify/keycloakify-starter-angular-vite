@@ -10,6 +10,8 @@ allowBuilds:
   msgpackr-extract: false
   nx: false
 
-minimumReleaseAgeExclude:
-  - '@keycloakify/angular@22.1.1'
-  - jsdom@31.0.1
+supportedArchitectures:
+  cpu: [ x64, arm64 ]
+  os: [ win32, darwin, linux ]
+ignoreWorkspaceRootCheck: true
+minimumReleaseAge: 0
